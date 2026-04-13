@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "@types/node": "^18.11.9",
-    "express": "^4.18.2",
+    "express": "^5.2.1",
     "node-fetch": "^3.2.10",
     "kuler": "^2.0.0"
   }
